@@ -76,10 +76,14 @@ h6 {
 
 :root {
   --teal-500: #20c997;
+  --gray-300: #e9ecef;
+  --space-2: 0.5rem;
   --space-4: 1rem;
   --space-6: 2rem;
 
   --color-primary: var(--teal-500);
+  --color-secondary: var(--gray-300);
+  --spacing-sm: var(--space-2);
   --spacing-md: var(--space-4);
   --spacing-lg: var(--space-6);
 }
@@ -108,13 +112,114 @@ body {
   grid-template-areas:
     'sidebar header header'
     'sidebar main main';
-  grid-template-rows: 150px 1fr;
+  grid-template-rows: auto 1fr;
   grid-template-columns: 200px 1fr;
 }
 
 .header {
   grid-area: header;
-  background-color: blanchedalmond;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  align-items: start;
+  padding: var(--spacing-md) var(--spacing-lg);
+  box-shadow: 0 2px 0 0 black;
+
+  .header-top-content {
+    display: grid;
+    grid-template-columns: 0.75fr auto;
+    align-items: center;
+    gap: var(--spacing-lg);
+
+    .menu-items {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      justify-items: end;
+      gap: var(--spacing-lg);
+
+      .user-info {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: var(--spacing-md);
+        align-items: center;
+      }
+    }
+  }
+
+  .header-bottom-content {
+    display: grid;
+    grid-template-columns: auto 1fr;
+
+    .user-info {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: var(--spacing-md);
+      align-items: center;
+
+      .user-info-content {
+        display: grid;
+        grid-template-rows: auto auto;
+        align-items: center;
+
+        .welcome-message {
+          font-size: 0.75rem;
+          font-weight: 600;
+        }
+
+        .user-name {
+          font-size: 1.75rem;
+          font-weight: 600;
+        }
+      }
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(3, auto);
+      align-content: center;
+      justify-content: end;
+      gap: var(--spacing-lg);
+    }
+  }
+}
+
+.btn {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--spacing-lg);
+  background-color: var(--color-primary);
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 100%;
+  background-color: var(--color-secondary);
+}
+
+.avatar-lg {
+  width: 80px;
+  height: 80px;
+  border-radius: 100%;
+  background-color: var(--color-secondary);
+}
+
+.search-bar {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--spacing-md);
+  align-content: start;
+  place-items: center;
+
+  > input {
+    border: none;
+    background-color: var(--color-secondary);
+    border-radius: var(--spacing-lg);
+    padding: var(--spacing-sm);
+    width: 100%;
+  }
 }
 
 .sidebar {

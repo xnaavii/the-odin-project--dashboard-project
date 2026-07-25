@@ -111,6 +111,11 @@ body {
     sans-serif;
 }
 
+svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
 .app {
   display: grid;
   width: 100%;
@@ -249,9 +254,22 @@ body {
   padding: var(--spacing-md) var(--spacing-lg);
   color: #ffffff;
 
-  .logo {
-    font-size: 2rem;
-    font-weight: 600;
+  svg {
+    fill: #ffffff;
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .logo-container {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: var(--spacing-sm);
+
+    > p {
+      font-size: 1.75rem;
+      font-weight: 600;
+    }
   }
 
   nav {
@@ -262,11 +280,26 @@ body {
   ul {
     list-style: none;
     padding: 0;
-  }
 
-  ul > li {
-    font-size: 1.5rem;
-    font-weight: 600;
+    display: grid;
+    gap: var(--spacing-sm);
+
+    li {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      align-items: center;
+      gap: var(--spacing-md);
+
+      svg {
+        width: 1.5rem;
+        height: 1.5rem;
+      }
+
+      p {
+        font-size: 1.5rem;
+        font-weight: 600;
+      }
+    }
   }
 }
 
@@ -320,7 +353,7 @@ body {
 
         .project-card-actions {
           display: grid;
-          grid-template-columns: repeat(3, auto);
+          grid-template-columns: repeat(3, 1.5rem);
           gap: var(--spacing-lg);
           justify-content: end;
         }

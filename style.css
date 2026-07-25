@@ -206,8 +206,8 @@ body {
 }
 
 .avatar {
-  width: 60px;
-  height: 60px;
+  width: 50px;
+  height: 50px;
   border-radius: 100%;
   background-color: var(--color-secondary);
 }
@@ -276,7 +276,7 @@ body {
   display: grid;
   gap: var(--spacing-lg);
   grid-template-columns: 1fr 300px;
-  grid-template-rows: 1fr 1fr;
+  grid-template-rows: auto 1fr;
 
   h2 {
     font-size: 1.2rem;
@@ -350,6 +350,38 @@ body {
       li > .announcements-description {
         font-size: 0.75rem;
         color: var(--color-muted);
+      }
+    }
+  }
+
+  .trending-section {
+    display: grid;
+    gap: var(--spacing-sm);
+    align-content: start;
+
+    ul {
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: var(--spacing-md);
+      padding: var(--spacing-lg) var(--spacing-lg);
+      border-radius: var(--spacing-sm);
+      background-color: #ffffff;
+      box-shadow: 5px 5px 5px 0px rgba(73, 80, 87, 20%);
+
+      li {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: var(--spacing-md);
+        align-items: center;
+
+        .username {
+          font-size: 1 rem;
+        }
+
+        .project-title {
+          color: var(--color-muted);
+        }
       }
     }
   }

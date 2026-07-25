@@ -105,6 +105,10 @@ body {
     sans-serif;
 }
 
+.app * {
+  border: 1px solid red;
+}
+
 .app {
   display: grid;
   width: 100%;
@@ -122,12 +126,11 @@ body {
   grid-template-rows: 1fr 1fr;
   align-items: start;
   padding: var(--spacing-md) var(--spacing-lg);
-  box-shadow: 0 2px 0 0 black;
 
   .header-top-content {
     display: grid;
     grid-template-columns: 0.75fr auto;
-    align-items: center;
+    align-items: start;
     gap: var(--spacing-lg);
 
     .menu-items {
@@ -235,7 +238,7 @@ body {
   align-items: start;
   align-content: start;
   gap: var(--spacing-lg);
-  padding: var(--spacing-md);
+  padding: var(--spacing-md) var(--spacing-lg);
 
   .logo {
     font-size: 1.5rem;

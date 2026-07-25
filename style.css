@@ -76,12 +76,14 @@ h6 {
 
 :root {
   --teal-700: #0ca678;
+  --teal-600: #12b886;
   --gray-300: #e9ecef;
   --space-2: 0.5rem;
   --space-4: 1rem;
   --space-6: 2rem;
 
   --color-primary: var(--teal-700);
+  --color-primary-hover: var(--teal-600);
   --color-secondary: var(--gray-300);
   --spacing-sm: var(--space-2);
   --spacing-md: var(--space-4);
@@ -193,6 +195,10 @@ body {
   color: #ffffff;
   border: none;
   font-weight: 600;
+
+  &:hover {
+    background-color: var(--color-primary-hover);
+  }
 }
 
 .avatar {

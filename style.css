@@ -128,6 +128,8 @@ body {
   grid-template-rows: 1fr 1fr;
   align-items: start;
   padding: var(--spacing-md) var(--spacing-lg);
+  position: relative;
+  box-shadow: 5px 5px 5px 0px rgba(73, 80, 87, 20%);
 
   .header-top-content {
     display: grid;
@@ -269,7 +271,6 @@ body {
 }
 
 .main {
-  margin-top: var(--spacing-md);
   background-color: var(--color-secondary);
   grid-area: main;
   padding: var(--spacing-md) var(--spacing-lg);

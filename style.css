@@ -75,13 +75,13 @@ h6 {
 }
 
 :root {
-  --teal-500: #20c997;
+  --teal-700: #0ca678;
   --gray-300: #e9ecef;
   --space-2: 0.5rem;
   --space-4: 1rem;
   --space-6: 2rem;
 
-  --color-primary: var(--teal-500);
+  --color-primary: var(--teal-700);
   --color-secondary: var(--gray-300);
   --spacing-sm: var(--space-2);
   --spacing-md: var(--space-4);
@@ -105,10 +105,6 @@ body {
     sans-serif;
 }
 
-.app * {
-  border: 1px solid red;
-}
-
 .app {
   display: grid;
   width: 100%;
@@ -117,7 +113,7 @@ body {
     'sidebar header header'
     'sidebar main main';
   grid-template-rows: auto 1fr;
-  grid-template-columns: 200px 1fr;
+  grid-template-columns: auto 1fr;
 }
 
 .header {
@@ -239,9 +235,11 @@ body {
   align-content: start;
   gap: var(--spacing-lg);
   padding: var(--spacing-md) var(--spacing-lg);
+  color: #ffffff;
 
   .logo {
-    font-size: 1.5rem;
+    font-size: 2rem;
+    font-weight: 600;
   }
 
   nav {
@@ -255,7 +253,8 @@ body {
   }
 
   ul > li {
-    font-size: 1.2rem;
+    font-size: 1.5rem;
+    font-weight: 600;
   }
 }
 

@@ -275,19 +275,19 @@ body {
   padding: var(--spacing-md) var(--spacing-lg);
   display: grid;
   gap: var(--spacing-md);
-  grid-template-columns: 1fr auto;
+  grid-template-columns: 1fr 300px;
   grid-template-rows: 1fr 1fr;
+
+  h2 {
+    font-size: 1.2rem;
+    font-weight: 500;
+  }
 
   .projects-section {
     grid-row: 1 / span 2;
     display: grid;
     grid-template-rows: auto 1fr;
     gap: var(--spacing-sm);
-
-    h2 {
-      font-size: 1.2rem;
-      font-weight: 500;
-    }
 
     .projects {
       display: grid;
@@ -323,6 +323,33 @@ body {
           gap: var(--spacing-lg);
           justify-content: end;
         }
+      }
+    }
+  }
+
+  .announcements-section {
+    display: grid;
+    gap: var(--spacing-sm);
+    align-content: start;
+
+    ul {
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: var(--spacing-md);
+      padding: var(--spacing-lg) var(--spacing-lg);
+      border-radius: var(--spacing-sm);
+      background-color: #ffffff;
+      box-shadow: 5px 5px 5px 0px rgba(73, 80, 87, 20%);
+
+      li > .announcements-title {
+        font-size: 1rem;
+        font-weight: 600;
+      }
+
+      li > .announcements-description {
+        font-size: 0.75rem;
+        color: var(--color-muted);
       }
     }
   }

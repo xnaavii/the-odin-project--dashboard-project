@@ -77,7 +77,9 @@ h6 {
 :root {
   --teal-700: #0ca678;
   --teal-600: #12b886;
+  --violet-400: #9775fa;
   --gray-300: #e9ecef;
+  --gray-700: #495057;
   --space-2: 0.5rem;
   --space-4: 1rem;
   --space-6: 2rem;
@@ -85,6 +87,8 @@ h6 {
   --color-primary: var(--teal-700);
   --color-primary-hover: var(--teal-600);
   --color-secondary: var(--gray-300);
+  --color-muted: var(--gray-700);
+  --color-brand: var(--violet-400);
   --spacing-sm: var(--space-2);
   --spacing-md: var(--space-4);
   --spacing-lg: var(--space-6);
@@ -265,6 +269,61 @@ body {
 }
 
 .main {
-  background-color: aquamarine;
+  margin-top: var(--spacing-md);
+  background-color: var(--color-secondary);
   grid-area: main;
+  padding: var(--spacing-md) var(--spacing-lg);
+  display: grid;
+  gap: var(--spacing-md);
+  grid-template-columns: 1fr auto;
+  grid-template-rows: 1fr 1fr;
+
+  .projects-section {
+    grid-row: 1 / span 2;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: var(--spacing-sm);
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 500;
+    }
+
+    .projects {
+      display: grid;
+      padding: 0;
+      gap: var(--spacing-lg);
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      align-content: start;
+
+      .project-card {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr auto;
+        background-color: #ffffff;
+        padding: var(--spacing-lg) var(--spacing-md);
+        border-radius: var(--spacing-sm);
+        border-left: 0.5rem solid var(--color-brand);
+        box-shadow: 5px 5px 5px 0px rgba(73, 80, 87, 20%);
+        min-height: 300px;
+        height: 100%;
+
+        .project-title {
+          font-size: 1.2rem;
+          font-weight: 600;
+        }
+
+        .project-description {
+          color: var(--color-muted);
+        }
+
+        .project-card-actions {
+          display: grid;
+          grid-template-columns: repeat(3, auto);
+          gap: var(--spacing-lg);
+          justify-content: end;
+        }
+      }
+    }
+  }
 }
